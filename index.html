@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>A Special Surprise For You</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <canvas id="fx"></canvas>
+    <button id="mu" aria-label="Toggle music">🔊</button>
+
+    <section class="scene" id="s1">
+      <button id="heart" aria-label="Open your surprise">❤️</button>
+      <h1>A Special Surprise For You</h1>
+      <p>Tap the heart</p>
+    </section>
+
+    <section class="scene" id="s2">
+      <div class="hb">HAPPY BIRTHDAY ❤️</div>
+
+      <div class="nm" id="nm">Dear ❤️</div>
+      <div class="row">
+        <div class="frame tilt">
+          <div class="in">
+            <img src="friend.jpg" alt="Birthday Photo" />
+          </div>
+        </div>
+
+        <div>
+          <div class="cake tilt" id="cake">
+            <div class="t t1"></div>
+            <div class="t t2"></div>
+            <div class="t t3"></div>
+            <div class="cd" style="left: 78px"><i class="fl"></i></div>
+            <div class="cd" style="left: 96px; bottom: 170px">
+              <i class="fl"></i>
+            </div>
+            <div class="cd" style="left: 114px"><i class="fl"></i></div>
+          </div>
+
+          <button class="btn" id="blow" style="margin-top: 26px">
+            🕯️ Make a wish &amp; blow
+          </button>
+        </div>
+      </div>
+
+      <div class="msg" id="msg">
+        <p>
+          May your life always shine like the stars. May every moment bring
+          happiness, every dream become reality, and every day bring new reasons
+          to smile.
+        </p>
+        <p>Keep Smiling! ✨</p>
+        <p>Stay Blessed! ✨</p>
+        <p class="rs">🌹 ✨ 🦋 ✨ 🌹</p>
+        <p class="sig">Happy Birthday ❤️</p>
+      </div>
+
+      <button class="btn" id="more" style="margin-top: 22px">
+        🎆 More surprises
+      </button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
